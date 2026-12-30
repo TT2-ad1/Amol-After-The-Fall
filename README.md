@@ -18,7 +18,7 @@ A third-person survival game set in a fictionalized, modern-day Amol, Mazandaran
 - Wicked Engine (primary engine)
 - Wicked Engine's integrated Jolt physics implementation
 - Material Maker for PBR texture authoring
-- Recast/navigation investigation after the walkable graybox is stable
+- **Navigation starting point:** follow Wicked Engine's official character-controller sample and its VoxelGrid/path-query workflow first; evaluate other navigation options only if the level design requires them.
 - Effekseer only after confirming the exact runtime/API integration
 
 Godot-only plugins such as Terrain3D and Voxel Tools are not direct Wicked Engine plugins; we will use engine-native or exportable alternatives.
@@ -42,8 +42,8 @@ See [Docs/VERTICAL_SLICE.md](Docs/VERTICAL_SLICE.md) and [PROJECT_STATUS.md](PRO
 
 Wicked Engine must be obtained and built separately from its official repository: https://github.com/turanszkij/WickedEngine
 
-The initial workflow is to import the OBJ graybox in Wicked Editor, save a native `.wiscene`, then connect the official character-controller sample to a rigged humanoid. Exact APIs will be verified against the engine version before writing adapters.
+The official third-person sample currently lives at [character_controller.lua](https://github.com/turanszkij/WickedEngine/blob/7f87163eeae06522ec73ae11dd2882b99c6790dd/Content/scripts/character_controller/character_controller.lua). It demonstrates a third-person camera, humanoid character movement, jumping, and VoxelGrid-based navigation/path queries. It expects compatible humanoid rigs and level geometry configured for navigation. We will adapt the sample only after importing and inspecting our own scene.
 
 ## Honesty about the prototype
 
-The current starter package contains a conceptual OBJ/MTL blockout and engine-agnostic Lua gameplay logic. The Lua modules are not yet wired to Wicked Engine scene entities, and the blockout is not survey-grade GIS. A native scene, rigged characters, animations, navmesh, and standalone EXE remain future milestones.
+The repository contains a conceptual OBJ/MTL blockout and engine-agnostic Lua gameplay logic. The Lua modules are not yet wired to Wicked Engine scene entities, and the blockout is not survey-grade GIS. A native scene, rigged characters, animations, and standalone EXE remain future milestones.
