@@ -36,7 +36,7 @@ Godot-only plugins such as Terrain3D and Voxel Tools are not direct Wicked Engin
 
 A compact connected district with a commercial street, residential alley, Haraz-side route and bridge, one safehouse, a third-person player, and 3–5 slow infected. The player can explore, make noise, attract infected, evade or fight, collect supplies, and return to safety.
 
-See [Docs/VERTICAL_SLICE.md](Docs/VERTICAL_SLICE.md) and [PROJECT_STATUS.md](PROJECT_STATUS.md).
+See [Docs/VERTICAL_SLICE.md](Docs/VERTICAL_SLICE.md), [Docs/ENGINE_SETUP.md](Docs/ENGINE_SETUP.md), and [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 ## Building
 
