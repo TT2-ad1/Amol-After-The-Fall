@@ -1,0 +1,35 @@
+newmtl ground
+Kd 0.22 0.25 0.19
+Ka 0.05 0.05 0.05
+
+newmtl asphalt
+Kd 0.12 0.13 0.14
+Ka 0.03 0.03 0.03
+
+newmtl water
+Kd 0.08 0.20 0.24
+Ka 0.02 0.05 0.06
+
+newmtl concrete
+Kd 0.38 0.39 0.37
+Ka 0.05 0.05 0.05
+
+newmtl building_a
+Kd 0.54 0.48 0.39
+Ka 0.06 0.05 0.04
+
+newmtl building_b
+Kd 0.38 0.43 0.44
+Ka 0.04 0.05 0.05
+
+newmtl building_c
+Kd 0.58 0.55 0.47
+Ka 0.05 0.05 0.04
+
+newmtl wood
+Kd 0.22 0.13 0.08
+Ka 0.03 0.02 0.01
+
+newmtl foliage
+Kd 0.12 0.23 0.12
+Ka 0.02 0.04 0.02
