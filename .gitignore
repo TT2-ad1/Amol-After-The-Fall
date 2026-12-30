@@ -1,0 +1,22 @@
+# Visual Studio / C++ build output
+.vs/
+[Bb]in/
+[Oo]bj/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.opendb
+
+# Wicked Engine generated/cache data
+Cache/
+Temp/
+Intermediate/
+Saved/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
