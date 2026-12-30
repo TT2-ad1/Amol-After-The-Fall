@@ -5,15 +5,17 @@ Updated: 2026-12-30
 ## Foundation
 - [x] Wicked Engine selected as primary engine.
 - [x] Core gameplay direction and first vertical-slice scope defined.
-- [x] Conceptual editable Amol city graybox generated as OBJ/MTL in the starter package.
-- [x] Engine-agnostic zombie decision logic drafted in Lua.
-- [x] Survival and melee rule logic drafted in Lua.
-- [x] Initial no-ray-tracing graphics profile drafted for RTX 2060-class hardware.
+- [x] Conceptual editable Amol city graybox committed as OBJ/MTL.
+- [x] OBJ generation utility committed.
+- [x] Engine-agnostic zombie decision logic committed in Lua.
+- [x] Survival and melee rule logic committed in Lua.
+- [x] Initial no-ray-tracing graphics profile committed for RTX 2060-class hardware.
+- [x] Official Wicked Engine third-person controller sample inspected; integration notes recorded.
 
 ## Next milestones
 - [ ] Import and inspect the graybox in Wicked Editor.
 - [ ] Save a native `.wiscene` and establish a repeatable project layout.
-- [ ] Verify the official third-person character-controller sample against the chosen engine revision.
+- [ ] Configure navigation/collision geometry for the official controller sample's VoxelGrid workflow.
 - [ ] Add a rigged player character and connect movement/camera.
 - [ ] Add one rigged infected character, animation states, and a scene adapter for perception and movement.
 - [ ] Add melee hit detection, health UI, and basic scavenging.
