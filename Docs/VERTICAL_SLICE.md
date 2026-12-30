@@ -1,0 +1,56 @@
+# AMOL: AFTER THE FALL — Vertical Slice
+
+## Identity
+
+A grounded zombie-survival story in contemporary Amol, Mazandaran. The visual identity draws on the atmospheric mystery of Control, the traversal and urban exploration of Assassin's Creed, and the environmental density of BioShock Infinite—without copying their assets or stories.
+
+## First playable area
+
+A small, connected district:
+- A commercial street and a residential alley.
+- Two- to four-storey building blocks, with a few accessible interiors.
+- A route beside the Haraz River and one traversable bridge.
+- One compact safehouse.
+- Three to five slow infected in the first encounter.
+- Later expansion: courtyard, stairwell, and rooftop alternate routes.
+
+## Core loop
+
+1. Explore and scavenge.
+2. Running, breaking objects, or fighting creates noise.
+3. Infected react to sound and line of sight.
+4. Choose to evade, hide, or fight.
+5. Return to the safehouse and manage supplies.
+
+## Infected
+
+- Initial archetype: slow Walker, dangerous in groups.
+- Runner archetype is deferred beyond the first slice.
+- Behavior states: idle, investigate, chase, attack, search, return, dead.
+- Human-like proportions, worn everyday clothing, and restrained decay; no fantasy armor or supernatural features.
+- Dismemberment and advanced hit reactions are deferred.
+
+## Player
+
+- Third-person over-the-shoulder camera.
+- Walk, run, jump, and later climb/traverse selected routes.
+- Melee weapon as a close-range survival tool.
+- Health and stamina.
+- Light/heavy melee attacks in a later milestone.
+
+## Performance principles
+
+- Ray tracing and path tracing off.
+- Scalable shadow distance and volumetrics.
+- LOD for buildings and foliage.
+- Distance-based infected simulation and a capped active population.
+- Mostly 1K/2K PBR textures.
+- First profile target: 1080p on RTX 2060; tune 1440p after profiling.
+
+## Milestones
+
+- **M0:** city graybox, native scene import, basic third-person controller.
+- **M1:** one rigged infected, chase/attack AI, melee, health HUD.
+- **M2:** sound perception, loot, safehouse, rain/fog cycle.
+- **M3:** vertical routes, navigation, VFX, audio, and polish.
+- **M4:** hardware testing, optimization, bug fixing, and Windows packaging.
