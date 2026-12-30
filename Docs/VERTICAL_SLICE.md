@@ -38,6 +38,18 @@ A small, connected district:
 - Health and stamina.
 - Light/heavy melee attacks in a later milestone.
 
+## Wicked Engine controller integration notes
+
+The official sample is located at [Content/scripts/character_controller/character_controller.lua](https://github.com/turanszkij/WickedEngine/blob/7f87163eeae06522ec73ae11dd2882b99c6790dd/Content/scripts/character_controller/character_controller.lua).
+
+The inspected sample documents:
+- Humanoid-rigged character assets (including supported automatic humanoid rigs from common import workflows).
+- A level geometry/navigation setup using the `Navmesh` tag and the sample's VoxelGrid/path-query workflow.
+- Player and NPC spawn metadata presets, with optional model-name and animation-set properties.
+- Keyboard controls: WASD, Left Ctrl for slow walk, Left Shift for run, Space for jump, right mouse button plus mouse movement for camera rotation; mouse wheel adjusts camera distance.
+
+This is the best first integration route. We should not invent a separate controller API or assume Recast is already part of the current sample. First import the city graybox, configure collision/navigation geometry, create a native scene, and test the official sample with a compatible humanoid rig. Then adapt our gameplay modules to the actual scene/entity APIs.
+
 ## Performance principles
 
 - Ray tracing and path tracing off.
