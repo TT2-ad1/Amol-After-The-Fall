@@ -20,12 +20,13 @@ def box(name, x, y, z, sx, sy, sz, mat):
     faces.extend((name,mat,[(base+a,base+b,base+c,base+d)]) for a,b,c,d in [
         (0,1,2,3),(5,4,7,6),(4,0,3,7),(1,5,6,2),(3,2,6,7),(4,5,1,0)])
 
-# Ground and road corridor
-box("Ground_Plot", 0,-0.6,0, 180,1.0,150,"ground")
+# Ground surface is exactly y=0 so roads and buildings sit visibly above it.
+box("Ground_Plot", 0,-0.5,0, 180,0.5,150,"ground")
 box("Main_Asphalt", 0,-0.05,0, 18,0.12,145,"asphalt")
 box("Side_Road_West", -34,-0.04,0, 12,0.12,145,"asphalt")
 box("Side_Road_East", 34,-0.04,0, 12,0.12,145,"asphalt")
-# Haraz river corridor (east-west across blockout) and bridge deck
+
+# Haraz river corridor and the road bridge crossing it.
 box("Haraz_River", 0,-0.25,43, 175,0.25,24,"water")
 box("Haraz_Bridge_Deck", 0,1.2,43, 28,1.0,10,"concrete")
 for x in (-12,12):
