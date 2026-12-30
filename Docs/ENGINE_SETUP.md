@@ -42,7 +42,7 @@ https://github.com/turanszkij/WickedEngine/blob/7f87163eeae06522ec73ae11dd2882b9
 
 The sample expects humanoid-rigged character assets and uses scene metadata presets for player/NPC placement. Its documented controls include WASD, Left Ctrl (slow walk), Left Shift (run), Space (jump), right mouse button plus mouse movement (camera rotation), and mouse wheel (camera distance).
 
-Its navigation setup uses the sample's VoxelGrid/path-query workflow and expects level objects configured for navigation. We will verify this in the Editor rather than assume that the current sample is a Recast integration.
+Its navigation setup uses the sample's VoxelGrid/path-query workflow and expects level objects configured for navigation. The inspected scripting API documents `CharacterComponent.SetPathGoal(goal, voxelgrid)` (processed on the next scene update), `GetPathQuery()` for results, `Scene.VoxelizeScene(...)` for generating the grid from scene geometry, and `Scene.Intersects(...)` for ray/shape queries. `VoxelGrid.SetVoxelSize(0.25)` sets the voxel half-extent uniformly. We will verify the scene configuration in the Editor rather than assume that the current sample is a Recast integration.
 
 ## 5. Next integration tasks
 
